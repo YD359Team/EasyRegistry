@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="examples/ER_Example/ER_Example.csproj" />
+  <Project Path="src/EasyRegistry/EasyRegistry.csproj" />
+</Solution>
